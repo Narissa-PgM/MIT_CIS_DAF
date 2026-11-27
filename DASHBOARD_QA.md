@@ -1,0 +1,100 @@
+# Faculty Director dashboard QA
+
+Chromium headless, HTML loaded via set_content.
+
+- PASS · No initial JavaScript errors: []
+- PASS · Default executive dashboard; appendix hidden
+- PASS · Eight functional tiles and three priority signals
+- PASS · Default calculated cash minimum
+- PASS · All initial treasury scenarios identical to preceding edition
+- PASS · 360px dashboard no horizontal overflow
+- PASS · 360px overview no horizontal overflow
+- PASS · 360px cis no horizontal overflow
+- PASS · 360px model no horizontal overflow
+- PASS · 360px areas no horizontal overflow
+- PASS · 360px control no horizontal overflow
+- PASS · 360px portfolio no horizontal overflow
+- PASS · 360px projects no horizontal overflow
+- PASS · 360px analytics no horizontal overflow
+- PASS · 360px ninety no horizontal overflow
+- PASS · 360px evidence no horizontal overflow
+- PASS · 390px dashboard no horizontal overflow
+- PASS · 390px overview no horizontal overflow
+- PASS · 390px cis no horizontal overflow
+- PASS · 390px model no horizontal overflow
+- PASS · 390px areas no horizontal overflow
+- PASS · 390px control no horizontal overflow
+- PASS · 390px portfolio no horizontal overflow
+- PASS · 390px projects no horizontal overflow
+- PASS · 390px analytics no horizontal overflow
+- PASS · 390px ninety no horizontal overflow
+- PASS · 390px evidence no horizontal overflow
+- PASS · 768px dashboard no horizontal overflow
+- PASS · 768px overview no horizontal overflow
+- PASS · 768px cis no horizontal overflow
+- PASS · 768px model no horizontal overflow
+- PASS · 768px areas no horizontal overflow
+- PASS · 768px control no horizontal overflow
+- PASS · 768px portfolio no horizontal overflow
+- PASS · 768px projects no horizontal overflow
+- PASS · 768px analytics no horizontal overflow
+- PASS · 768px ninety no horizontal overflow
+- PASS · 768px evidence no horizontal overflow
+- PASS · 1024px dashboard no horizontal overflow
+- PASS · 1024px overview no horizontal overflow
+- PASS · 1024px cis no horizontal overflow
+- PASS · 1024px model no horizontal overflow
+- PASS · 1024px areas no horizontal overflow
+- PASS · 1024px control no horizontal overflow
+- PASS · 1024px portfolio no horizontal overflow
+- PASS · 1024px projects no horizontal overflow
+- PASS · 1024px analytics no horizontal overflow
+- PASS · 1024px ninety no horizontal overflow
+- PASS · 1024px evidence no horizontal overflow
+- PASS · 1440px dashboard no horizontal overflow
+- PASS · 1440px overview no horizontal overflow
+- PASS · 1440px cis no horizontal overflow
+- PASS · 1440px model no horizontal overflow
+- PASS · 1440px areas no horizontal overflow
+- PASS · 1440px control no horizontal overflow
+- PASS · 1440px portfolio no horizontal overflow
+- PASS · 1440px projects no horizontal overflow
+- PASS · 1440px analytics no horizontal overflow
+- PASS · 1440px ninety no horizontal overflow
+- PASS · 1440px evidence no horizontal overflow
+- PASS · Stress scenario updates executive signals
+- PASS · Shared treasury scenario control
+- PASS · Stress recommendation propagates
+- PASS · Cadence 0 displays four workstreams
+- PASS · Cadence 0 starts proposed
+- PASS · Cadence 0 simulated action
+- PASS · Cadence 0 deliverable and trigger visible
+- PASS · Cadence 1 displays four workstreams
+- PASS · Cadence 1 starts proposed
+- PASS · Cadence 1 simulated action
+- PASS · Cadence 1 deliverable and trigger visible
+- PASS · Cadence 2 displays four workstreams
+- PASS · Cadence 2 starts proposed
+- PASS · Cadence 2 simulated action
+- PASS · Cadence 2 deliverable and trigger visible
+- PASS · Cadence 3 displays four workstreams
+- PASS · Cadence 3 starts proposed
+- PASS · Cadence 3 simulated action
+- PASS · Cadence 3 deliverable and trigger visible
+- PASS · Cadence 4 displays four workstreams
+- PASS · Cadence 4 starts proposed
+- PASS · Cadence 4 simulated action
+- PASS · Cadence 4 deliverable and trigger visible
+- PASS · Independent cadence state retained
+- PASS · Cadence reset
+- PASS · HR tile opens original detailed workspace
+- PASS · Return dashboard hides appendix
+- PASS · Full Index accessible on dashboard
+- PASS · Index links operating playbook
+- PASS · Faculty Director briefing export
+- PASS · Export warning and unapproved status
+- PASS · Original exhibit updates dashboard scenario
+- PASS · No runtime errors during targeted checks: []
+- PASS · No duplicate IDs
+
+Total: 94 targeted checks. No deployed GitHub, physical-device or independent model-validation test. Prior reports retained.

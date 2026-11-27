@@ -176,3 +176,7 @@ See [DAF_OPS_QA.md](DAF_OPS_QA.md) for 119/119 targeted browser checks and the s
 ## Presentation edition
 
 See `VISUAL_QA.md` for 103/103 current targeted checks. This supersedes earlier decision wording and chart layout checks. Earlier regression reports are retained as historical records.
+
+
+## Dashboard-first edition
+See `DASHBOARD_QA.md`: 94 targeted checks, 55 panel/viewport combinations, initial treasury results unchanged. Existing detailed workspaces remain available.

@@ -1,3 +1,17 @@
+# MIT CIS · Faculty Director Executive Dashboard
+
+Start with `executive-brief.pdf` (two pages), then open `index.html` for the one-page executive working dashboard. This candidate work sample is not an official MIT system.
+
+## New dashboard-first edition
+
+- Executive dashboard: three priority financial signals, eight functional summaries and a common scenario selector. Click each tile for its detailed working model.
+- Operating playbook: Daily, Weekly, Monthly, Quarterly and Yearly views, each with four action groups, proposed role owners, expected deliverables, escalation triggers, and Faculty Director reporting cadence. Checkboxes are session-only simulations; no approvals or real case data are recorded.
+- Faculty Director report: current scenario signals, decision memo, three requested decisions, escalation and verification, and text export. Financial data are synthetic and clearly labeled; published directory coverage is distinct. The prior ten-tab hub is retained as detailed workspaces in the same HTML file, sharing the original model state.
+- `DASHBOARD_QA.md` records 94 targeted checks, including 55 responsive panel checks and the prior-vs-new treasury output comparison. Historical QA reports follow in this repository.
+- Publish all files in one GitHub Pages folder. `index.html` is the landing page; `career-profile.html` and `executive-brief.pdf` remain linked. Actual GitHub URL and end-to-end publication have not been verified. No resume or cover letter included in this website-only package.
+
+## Previous edition documentation (retained for reference)
+
 # MIT CIS — Director of Administration & Finance Work Sample
 
 **Treasury and liquidity extension · November 26, 2026.** Candidate work sample, not an official MIT system, bank position or authorization. The supplied CIS DAF job description (pp. 2–4; p. 1 outstanding) is the basis for local financial administration; Institute treasury functions are an additional, separately labeled central-VPF interface demonstration.
