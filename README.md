@@ -135,3 +135,8 @@ Seven expandable workspaces added without new navigation tabs: communications, r
 ## Final review edition
 
 The Faculty Director report opens the fixed two-page PDF (not a dynamic report); the current live recommendation is labeled Recommended action and sentence case in the dashboard and detailed treasury memo. The representation workspace specifies quarterly review with the Faculty Director. No navigation tabs or financial calculations added/changed. Prior dashboard text-export tests are historical and superseded. See FINAL_REVIEW_QA.md.
+
+
+## Brief alignment edition
+
+Page 2 of the two-page executive brief now explicitly includes communications and external representation, and public and interdisciplinary programs. The PDF remains two US Letter pages and retains synthetic warnings. The interactive hub and career profile are unchanged. See BRIEF_ALIGNMENT_QA.md. Private resume and cover letter are available in the complete application package, not in the website ZIP. Verify proposed live GitHub links before submission.
