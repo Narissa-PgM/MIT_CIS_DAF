@@ -1,0 +1,111 @@
+# Presentation revision QA
+
+Local headless Chromium, not deployed GitHub. PDF visually inspected after rendering.
+
+- PASS · Unique HTML IDs
+- PASS · Every treasury exhibit visibly labeled
+- PASS · 32 modeled sections plus mixed-source registry label
+- PASS · 12 compact charts with interpretation panels
+- PASS · No initial decisions checked
+- PASS · Treasury scenario snapshot identical to prior edition
+- PASS · Initial runtime error-free []
+- PASS · Overview warning visible
+- PASS · Warning precedes headline metrics
+- PASS · Decision default explicitly not approved
+- PASS · All 9 items explicitly unapproved
+- PASS · Partial simulation remains unapproved
+- PASS · Complete simulation remains unapproved
+- PASS · Reset returns proposed status
+- PASS · vplot-service compact desktop width 677px
+- PASS · vplot-service explanation expands
+- PASS · vplot-capacity compact desktop width 677px
+- PASS · vplot-capacity explanation expands
+- PASS · trBankMix compact desktop width 677px
+- PASS · trBankMix explanation expands
+- PASS · trVarChart compact desktop width 677px
+- PASS · trVarChart explanation expands
+- PASS · trWeekChart compact desktop width 677px
+- PASS · trWeekChart explanation expands
+- PASS · pfChart compact desktop width 677px
+- PASS · pfChart explanation expands
+- PASS · trMonthChart compact desktop width 677px
+- PASS · trMonthChart explanation expands
+- PASS · trDebtChart compact desktop width 677px
+- PASS · trDebtChart explanation expands
+- PASS · trCapChart compact desktop width 677px
+- PASS · trCapChart explanation expands
+- PASS · trYearsChart compact desktop width 677px
+- PASS · trYearsChart explanation expands
+- PASS · vplot-budget compact desktop width 677px
+- PASS · vplot-budget explanation expands
+- PASS · mcChart compact desktop width 677px
+- PASS · mcChart explanation expands
+- PASS · Weekly chart keyboard drill works
+- PASS · Stress selection retained
+- PASS · Enlarged exhibit retains badge
+- PASS · Enlargement preserves selected scenario
+- PASS · Close restores original live exhibit
+- PASS · Monthly drilldown still works
+- PASS · Ledger bar opens editor
+- PASS · Ledger edit still propagates exactly once
+- PASS · Monte Carlo histogram rendered
+- PASS · All three cases weekly and monthly cash roll-forwards close
+- PASS · 360px overview no page overflow
+- PASS · 360px cis no page overflow
+- PASS · 360px model no page overflow
+- PASS · 360px areas no page overflow
+- PASS · 360px control no page overflow
+- PASS · 360px portfolio no page overflow
+- PASS · 360px projects no page overflow
+- PASS · 360px analytics no page overflow
+- PASS · 360px ninety no page overflow
+- PASS · 360px evidence no page overflow
+- PASS · 390px overview no page overflow
+- PASS · 390px cis no page overflow
+- PASS · 390px model no page overflow
+- PASS · 390px areas no page overflow
+- PASS · 390px control no page overflow
+- PASS · 390px portfolio no page overflow
+- PASS · 390px projects no page overflow
+- PASS · 390px analytics no page overflow
+- PASS · 390px ninety no page overflow
+- PASS · 390px evidence no page overflow
+- PASS · 768px overview no page overflow
+- PASS · 768px cis no page overflow
+- PASS · 768px model no page overflow
+- PASS · 768px areas no page overflow
+- PASS · 768px control no page overflow
+- PASS · 768px portfolio no page overflow
+- PASS · 768px projects no page overflow
+- PASS · 768px analytics no page overflow
+- PASS · 768px ninety no page overflow
+- PASS · 768px evidence no page overflow
+- PASS · 1024px overview no page overflow
+- PASS · 1024px cis no page overflow
+- PASS · 1024px model no page overflow
+- PASS · 1024px areas no page overflow
+- PASS · 1024px control no page overflow
+- PASS · 1024px portfolio no page overflow
+- PASS · 1024px projects no page overflow
+- PASS · 1024px analytics no page overflow
+- PASS · 1024px ninety no page overflow
+- PASS · 1024px evidence no page overflow
+- PASS · 1440px overview no page overflow
+- PASS · 1440px cis no page overflow
+- PASS · 1440px model no page overflow
+- PASS · 1440px areas no page overflow
+- PASS · 1440px control no page overflow
+- PASS · 1440px portfolio no page overflow
+- PASS · 1440px projects no page overflow
+- PASS · 1440px analytics no page overflow
+- PASS · 1440px ninety no page overflow
+- PASS · 1440px evidence no page overflow
+- PASS · No JS errors: []
+- PASS · PDF exactly 2 pages
+- PASS · US Letter PDF
+- PASS · Page 1 starts with synthetic-data badge
+- PASS · Page 2 starts with synthetic-data badge
+
+103/103 passed.
+
+Scope: presentation changes and targeted regressions; no new institutional data or independent model validation. Desktop chart widths capped, narrow-screen charts scroll inside their own container; actual device and live site checks remain outstanding.

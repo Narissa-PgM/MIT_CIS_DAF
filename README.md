@@ -84,3 +84,12 @@ Start with [two-page executive brief (PDF)](executive-brief.pdf) or [print-frien
 - Decisions default to Not started; only explicit user interaction creates simulation status. No institutional approval implied.
 
 - [Final application revision QA](APPLICATION_QA.md): 68/68 targeted local checks passed.
+
+
+## Presentation edition
+
+- Start with `executive-brief.pdf`; the interactive hub is the appendix.
+- **SYNTHETIC SCENARIO · NOT MIT ACTUALS** is displayed before every modeled financial exhibit and at the top of both brief pages. Published program names and context remain separately attributed.
+- Twelve compact chart workspaces use adjacent interpretation and expandable explanations, with the existing point/row drill-downs and enlargement controls preserved. Narrow screens can scroll dense charts within their own containers.
+- The first-30-days discussion agenda starts at **Proposed · not approved**, with all nine boxes unchecked. Simulation never records real approval.
+- `VISUAL_QA.md` documents the new presentation checks; earlier QA reports are historical. The default treasury scenario outputs are unchanged.
