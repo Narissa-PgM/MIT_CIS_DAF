@@ -1,0 +1,108 @@
+# Treasury extension — smoke test
+
+Chromium headless using HTML loaded via set_content, not deployed GitHub. All cases synthetic.
+
+- PASS · Initial JavaScript execution: []
+- PASS · 13 direct weekly periods
+- PASS · 12 rolling monthly periods
+- PASS · Five annual periods in three scenarios
+- PASS · Eight actual ledger IDs mapped
+- PASS · Seven KPIs
+- PASS · All weekly and monthly cash identities close, all 3 cases
+- PASS · Debt payments reconcile to annual debt schedule
+- PASS · Weekly periods reconcile to shared daily events
+- PASS · Monthly periods reconcile to opening/closing total
+- PASS · Restricted gross and deficits separately reconcile
+- PASS · Capital retainage/draws sum to cost and reimbursements capped
+- PASS · Five-year unrestricted roll-forward closes
+- PASS · Scenario selection changes direct view
+- PASS · Keyboard chart drill-down
+- PASS · Monthly case drill-down
+- PASS · Ledger commitment edit propagates exactly once into unrestricted forecast
+- PASS · Cash receipt mapping change propagates
+- PASS · Capital draw timing moves exact days
+- PASS · 100bp variable-rate change on $400K adds $4K
+- PASS · Frozen variance bridge closes
+- PASS · Frozen baseline not overwritten by edits
+- PASS · Offsetting account differences do not release bank controls
+- PASS · Unverified eligibility defaults HOLD
+- PASS · Recommendation requires validation
+- PASS · Scenario JSON download
+- PASS · 13-week CSV download
+- PASS · Treasury enlargement works
+- PASS · Live card restored after enlargement
+- PASS · Reset / ledger synchronization
+- PASS · 360px overview no document overflow
+- PASS · 360px cis no document overflow
+- PASS · 360px model no document overflow
+- PASS · 360px areas no document overflow
+- PASS · 360px control no document overflow
+- PASS · 360px portfolio no document overflow
+- PASS · 360px projects no document overflow
+- PASS · 360px analytics no document overflow
+- PASS · 360px ninety no document overflow
+- PASS · 360px evidence no document overflow
+- PASS · 390px overview no document overflow
+- PASS · 390px cis no document overflow
+- PASS · 390px model no document overflow
+- PASS · 390px areas no document overflow
+- PASS · 390px control no document overflow
+- PASS · 390px portfolio no document overflow
+- PASS · 390px projects no document overflow
+- PASS · 390px analytics no document overflow
+- PASS · 390px ninety no document overflow
+- PASS · 390px evidence no document overflow
+- PASS · 768px overview no document overflow
+- PASS · 768px cis no document overflow
+- PASS · 768px model no document overflow
+- PASS · 768px areas no document overflow
+- PASS · 768px control no document overflow
+- PASS · 768px portfolio no document overflow
+- PASS · 768px projects no document overflow
+- PASS · 768px analytics no document overflow
+- PASS · 768px ninety no document overflow
+- PASS · 768px evidence no document overflow
+- PASS · 1024px overview no document overflow
+- PASS · 1024px cis no document overflow
+- PASS · 1024px model no document overflow
+- PASS · 1024px areas no document overflow
+- PASS · 1024px control no document overflow
+- PASS · 1024px portfolio no document overflow
+- PASS · 1024px projects no document overflow
+- PASS · 1024px analytics no document overflow
+- PASS · 1024px ninety no document overflow
+- PASS · 1024px evidence no document overflow
+- PASS · 1440px overview no document overflow
+- PASS · 1440px cis no document overflow
+- PASS · 1440px model no document overflow
+- PASS · 1440px areas no document overflow
+- PASS · 1440px control no document overflow
+- PASS · 1440px portfolio no document overflow
+- PASS · 1440px projects no document overflow
+- PASS · 1440px analytics no document overflow
+- PASS · 1440px ninety no document overflow
+- PASS · 1440px evidence no document overflow
+- PASS · No JS runtime errors: []
+- PASS · No duplicate HTML IDs
+
+Limitations: targeted calculation identity and interaction tests, not independent financial/audit validation; actual bank, debt, award, project and investment data unavailable. Physical device, full print, live GitHub and comprehensive link testing outstanding.
+
+## Additional edge cases and optional analytics
+
+- PASS · Bank fee arithmetic
+- PASS · Counterparty concentration watch
+- PASS · Counterparty threshold updates
+- PASS · Eligible synthetic expense passes only with evidence
+- PASS · Budget overrun blocks expense
+- PASS · Restricted debt charge is blocked
+- PASS · Stress scenario triggers escalation / prefund
+- PASS · Zero debt shows no applicable DSCR
+- PASS · New ledger account automatically added to cash map
+- PASS · New account receipt assumption not invented
+- PASS · Deleted ledger account removed from cash forecast
+- PASS · As-of date updates shared calendar
+- PASS · Export cis-synthetic-12-month-liquidity.csv
+- PASS · Export cis-synthetic-cash-variance.csv
+- PASS · Export cis-synthetic-bank-controls.csv
+- PASS · Export cis-synthetic-decision-memo.txt
+- PASS · No runtime errors during additional edge tests

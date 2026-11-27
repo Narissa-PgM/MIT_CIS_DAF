@@ -1,0 +1,134 @@
+# DAF operations edition — targeted smoke test
+
+Chromium set_content, synthetic inputs, November 26 2026. Earlier treasury QA retained separately.
+
+- PASS · Initial JS execution: []
+- PASS · 360px overview responsive
+- PASS · 360px cis responsive
+- PASS · 360px model responsive
+- PASS · 360px areas responsive
+- PASS · 360px control responsive
+- PASS · 360px portfolio responsive
+- PASS · 360px projects responsive
+- PASS · 360px analytics responsive
+- PASS · 360px ninety responsive
+- PASS · 360px evidence responsive
+- PASS · 390px overview responsive
+- PASS · 390px cis responsive
+- PASS · 390px model responsive
+- PASS · 390px areas responsive
+- PASS · 390px control responsive
+- PASS · 390px portfolio responsive
+- PASS · 390px projects responsive
+- PASS · 390px analytics responsive
+- PASS · 390px ninety responsive
+- PASS · 390px evidence responsive
+- PASS · 768px overview responsive
+- PASS · 768px cis responsive
+- PASS · 768px model responsive
+- PASS · 768px areas responsive
+- PASS · 768px control responsive
+- PASS · 768px portfolio responsive
+- PASS · 768px projects responsive
+- PASS · 768px analytics responsive
+- PASS · 768px ninety responsive
+- PASS · 768px evidence responsive
+- PASS · 1024px overview responsive
+- PASS · 1024px cis responsive
+- PASS · 1024px model responsive
+- PASS · 1024px areas responsive
+- PASS · 1024px control responsive
+- PASS · 1024px portfolio responsive
+- PASS · 1024px projects responsive
+- PASS · 1024px analytics responsive
+- PASS · 1024px ninety responsive
+- PASS · 1024px evidence responsive
+- PASS · 1440px overview responsive
+- PASS · 1440px cis responsive
+- PASS · 1440px model responsive
+- PASS · 1440px areas responsive
+- PASS · 1440px control responsive
+- PASS · 1440px portfolio responsive
+- PASS · 1440px projects responsive
+- PASS · 1440px analytics responsive
+- PASS · 1440px ninety responsive
+- PASS · 1440px evidence responsive
+- PASS · Proposed FTE
+- PASS · Incremental funding gap
+- PASS · FTE edit updates run rate
+- PASS · Capacity model baseline updates HR
+- PASS · Invalid training denominator guarded
+- PASS · HR enlargement
+- PASS · Enlarge retains staffing inputs
+- PASS · org detail 1
+- PASS · org detail 2
+- PASS · org detail 3
+- PASS · org detail 4
+- PASS · hr detail 1
+- PASS · hr detail 2
+- PASS · hr detail 3
+- PASS · hr detail 4
+- PASS · hr detail 5
+- PASS · hr detail 6
+- PASS · hr detail 7
+- PASS · academic detail 1
+- PASS · academic detail 2
+- PASS · academic detail 3
+- PASS · academic detail 4
+- PASS · academic detail 5
+- PASS · academic detail 6
+- PASS · space detail 1
+- PASS · space detail 2
+- PASS · space detail 3
+- PASS · space detail 4
+- PASS · space detail 5
+- PASS · space detail 6
+- PASS · intl detail 1
+- PASS · intl detail 2
+- PASS · intl detail 3
+- PASS · intl detail 4
+- PASS · intl detail 5
+- PASS · intl detail 6
+- PASS · intl detail 7
+- PASS · intl detail 8
+- PASS · systems detail 1
+- PASS · systems detail 2
+- PASS · systems detail 3
+- PASS · systems detail 4
+- PASS · systems detail 5
+- PASS · systems detail 6
+- PASS · systems detail 7
+- PASS · Academic initial HOLD
+- PASS · Academic evidence complete, review only
+- PASS · Past appointment date holds
+- PASS · Changing academic request clears evidence
+- PASS · International initial hold
+- PASS · Possible sanctions match holds despite all checks
+- PASS · Specialist disposition plus evidence permits review only
+- PASS · International case resets checks
+- PASS · Workstation shortage
+- PASS · Event staffing gap
+- PASS · Space readiness resolves
+- PASS · Over-capacity event holds
+- PASS · Systems release evidence
+- PASS · Nine decision discussions
+- PASS · Decision checklist complete, no actual authorization
+- PASS · Full index contains HR
+- PASS · Full index opens HR
+- PASS · Treasury weekly/monthly identities still close
+- PASS · Treasury periods retained
+- PASS · Original ledger accounts preserved
+- PASS · No JS errors: []
+- PASS · Unique IDs
+- PASS · All six indexed sections present
+
+119/119 checks passed. Not a full production/policy audit; real staff, funding, approvals, appointments and system access unknown. GitHub and physical device testing not performed.
+
+## Executive brief print QA
+
+- PASS · Chromium print output: exactly two US Letter pages (612 × 792 pt).
+- PASS · Both final rendered pages visually inspected; no clipped or overlapping text.
+- PASS · Default financial values reconciled to the live treasury snapshot (base, downside and stress).
+- PASS · Executive brief HTML and PDF are included beside the hub with relative links.
+
+The print brief is a frozen default-scenario snapshot, not dynamically regenerated on scenario edits.
