@@ -204,3 +204,8 @@ The Faculty Director report opens the fixed two-page PDF (not a dynamic report);
 ## Brief alignment edition
 
 Page 2 of the two-page executive brief now explicitly includes communications and external representation, and public and interdisciplinary programs. The PDF remains two US Letter pages and retains synthetic warnings. The interactive hub and career profile are unchanged. See BRIEF_ALIGNMENT_QA.md. Private resume and cover letter are available in the complete application package, not in the website ZIP. Verify proposed live GitHub links before submission.
+
+
+## Portrait career-profile edition
+
+The career profile is cloned from the supplied MIT Sloan design and tailored to MIT CIS DAF job 26157. Portrait embedded in HTML; no separate image file needed. Existing executive dashboard and brief unchanged. See PORTRAIT_PROFILE_QA.md. Public website archive only; private application documents unchanged.

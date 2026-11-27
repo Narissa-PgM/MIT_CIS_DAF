@@ -1,0 +1,70 @@
+# CIS DAF career profile clone QA
+
+Original MIT Sloan template, supplied portrait embedded, existing career chart code retained.
+
+- PASS · Embedded portrait decoded successfully
+- PASS · CIS title and role
+- PASS · Four career proof cards
+- PASS · Six DAF role-fit cards
+- PASS · 360px page width contained
+- PASS · 390px page width contained
+- PASS · 768px page width contained
+- PASS · 1024px page width contained
+- PASS · 1440px page width contained
+- PASS · Proof/role-fit popup k-3 opens
+- PASS · k-3 Escape closes
+- PASS · Proof/role-fit popup k-1 opens
+- PASS · k-1 Escape closes
+- PASS · Proof/role-fit popup k-2 opens
+- PASS · k-2 Escape closes
+- PASS · Proof/role-fit popup k-4 opens
+- PASS · k-4 Escape closes
+- PASS · Proof/role-fit popup cis-1 opens
+- PASS · cis-1 Escape closes
+- PASS · Proof/role-fit popup cis-2 opens
+- PASS · cis-2 Escape closes
+- PASS · Proof/role-fit popup cis-3 opens
+- PASS · cis-3 Escape closes
+- PASS · Proof/role-fit popup cis-4 opens
+- PASS · cis-4 Escape closes
+- PASS · Proof/role-fit popup cis-5 opens
+- PASS · cis-5 Escape closes
+- PASS · Proof/role-fit popup cis-6 opens
+- PASS · cis-6 Escape closes
+- PASS · now role details and mix render
+- PASS · harvard role details and mix render
+- PASS · andover role details and mix render
+- PASS · uams role details and mix render
+- PASS · early role details and mix render
+- PASS · unctad role details and mix render
+- PASS · Historical advancement record layers tab
+- PASS · Faculty DataHub tab
+- PASS · overview correct work-sample popup and valid destination
+- PASS · overview closes work sample
+- PASS · now correct work-sample popup and valid destination
+- PASS · now closes work sample
+- PASS · cis-1 correct work-sample popup and valid destination
+- PASS · cis-1 closes work sample
+- PASS · cis-2 correct work-sample popup and valid destination
+- PASS · cis-2 closes work sample
+- PASS · cis-3 correct work-sample popup and valid destination
+- PASS · cis-3 closes work sample
+- PASS · cis-4 correct work-sample popup and valid destination
+- PASS · cis-4 closes work sample
+- PASS · cis-5 correct work-sample popup and valid destination
+- PASS · cis-5 closes work sample
+- PASS · cis-6 correct work-sample popup and valid destination
+- PASS · cis-6 closes work sample
+- PASS · overview correct work-sample popup and valid destination
+- PASS · overview closes work sample
+- PASS · playbook correct work-sample popup and valid destination
+- PASS · playbook closes work sample
+- PASS · Brief links point to existing PDF
+- PASS · No duplicate IDs
+- PASS · No JavaScript runtime errors: []
+- PASS · index.html unchanged byte-for-byte
+- PASS · executive-brief.html unchanged byte-for-byte
+- PASS · executive-brief.pdf unchanged byte-for-byte
+- PASS · No stale Sloan target or Annual Fund copy
+
+Work-sample iframe visible destination verified for 0 of 10 actions. Local file navigation available: False. Live GitHub publication and external URLs not tested. Historical career figures are candidate-reported; role mix is illustrative.
