@@ -1,0 +1,94 @@
+# Targeted operating coverage QA
+
+Actual Chromium browser, local HTML via set_content.
+
+- PASS · All three treasury case outputs unchanged
+- PASS · Six opening indicators
+- PASS · No new navigation tabs
+- PASS · Seven additions in existing sections
+- PASS · New details collapsed initially
+- PASS · Correct parent: jd-communications
+- PASS · Visible working detail: jd-communications
+- PASS · Synthetic label: jd-communications
+- PASS · Correct parent: jd-representation
+- PASS · Visible working detail: jd-representation
+- PASS · Synthetic label: jd-representation
+- PASS · Correct parent: jd-org-development
+- PASS · Visible working detail: jd-org-development
+- PASS · Synthetic label: jd-org-development
+- PASS · Correct parent: jd-recruitment
+- PASS · Visible working detail: jd-recruitment
+- PASS · Synthetic label: jd-recruitment
+- PASS · Correct parent: jd-space-planning
+- PASS · Visible working detail: jd-space-planning
+- PASS · Synthetic label: jd-space-planning
+- PASS · Correct parent: jd-public-funding
+- PASS · Visible working detail: jd-public-funding
+- PASS · Synthetic label: jd-public-funding
+- PASS · Correct parent: jd-public-program
+- PASS · Visible working detail: jd-public-program
+- PASS · Synthetic label: jd-public-program
+- PASS · Open rate
+- PASS · Attendance rate
+- PASS · Response time
+- PASS · Adoption
+- PASS · Audience changes details
+- PASS · Invalid count blocked
+- PASS · Communications gate still review only
+- PASS · Sponsor representation routing
+- PASS · Single evidence insufficient
+- PASS · Backup and SOP both required
+- PASS · Recruitment sequential gate
+- PASS · Next recruitment gate opens
+- PASS · Revoked evidence clears downstream milestone
+- PASS · Space utilization reads existing model
+- PASS · Move funding gap
+- PASS · Room shortfall
+- PASS · Space capacity edits propagate
+- PASS · Published registry selector contains 71 records
+- PASS · Program gap excludes pending sponsorship
+- PASS · Pending support does not count
+- PASS · Confirmed eligible coverage closes gap
+- PASS · Financial fit alone insufficient
+- PASS · Funding review evidence gate
+- PASS · Funding gap propagates
+- PASS · Program attendance
+- PASS · Survey response
+- PASS · Staff gap blocks public program despite complete sample checks
+- PASS · Event staffing and financial readiness linked
+- PASS · Dashboard academic explicit sample label
+- PASS · Dashboard international explicit sample label
+- PASS · Appendix project label
+- PASS · Underlying source cards label sample checks
+- PASS · Underlying report packages label
+- PASS · Full index opens new work detail
+- PASS · 360px jd-communications no document overflow
+- PASS · 360px jd-org-development no document overflow
+- PASS · 360px jd-space-planning no document overflow
+- PASS · 360px jd-public-funding no document overflow
+- PASS · 360px jd-public-program no document overflow
+- PASS · 390px jd-communications no document overflow
+- PASS · 390px jd-org-development no document overflow
+- PASS · 390px jd-space-planning no document overflow
+- PASS · 390px jd-public-funding no document overflow
+- PASS · 390px jd-public-program no document overflow
+- PASS · 768px jd-communications no document overflow
+- PASS · 768px jd-org-development no document overflow
+- PASS · 768px jd-space-planning no document overflow
+- PASS · 768px jd-public-funding no document overflow
+- PASS · 768px jd-public-program no document overflow
+- PASS · 1024px jd-communications no document overflow
+- PASS · 1024px jd-org-development no document overflow
+- PASS · 1024px jd-space-planning no document overflow
+- PASS · 1024px jd-public-funding no document overflow
+- PASS · 1024px jd-public-program no document overflow
+- PASS · 1440px jd-communications no document overflow
+- PASS · 1440px jd-org-development no document overflow
+- PASS · 1440px jd-space-planning no document overflow
+- PASS · 1440px jd-public-funding no document overflow
+- PASS · 1440px jd-public-program no document overflow
+- PASS · New operating assumptions do not alter existing treasury outputs
+- PASS · No duplicate IDs
+- PASS · No runtime errors: []
+
+Scope: new workspaces and selected existing regression checks. Not a complete prior suite rerun or live GitHub test.

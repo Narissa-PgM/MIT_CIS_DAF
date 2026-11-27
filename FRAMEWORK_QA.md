@@ -1,0 +1,114 @@
+# Role framework QA
+
+Actual headless Chromium, local HTML set_content.
+
+- PASS · Treasury case outputs match previous edition
+- PASS · Opening dashboard remains six indicators
+- PASS · Six role visual cards
+- PASS · 24 framework shortcuts
+- PASS · Role 1 SMARTER directly opens
+- PASS · Role 1 seven SMARTER checkpoints
+- PASS · Role 1 SMARTER restores focus
+- PASS · Role 1 SWOT directly opens
+- PASS · Role 1 four SWOT quadrants
+- PASS · Role 1 SWOT restores focus
+- PASS · Role 1 KPI directly opens
+- PASS · Role 1 four populated live KPIs
+- PASS · Role 1 KPI restores focus
+- PASS · Role 1 ROI directly opens
+- PASS · Role 1 zero cost return undefined
+- PASS · Role 1 savings unverified
+- PASS · Service ROI reads live recovered hours
+- PASS · ROI cost calculation
+- PASS · ROI reset
+- PASS · Role 1 ROI restores focus
+- PASS · Role 2 SMARTER directly opens
+- PASS · Role 2 seven SMARTER checkpoints
+- PASS · Role 2 SMARTER restores focus
+- PASS · Role 2 SWOT directly opens
+- PASS · Role 2 four SWOT quadrants
+- PASS · Role 2 SWOT restores focus
+- PASS · Role 2 KPI directly opens
+- PASS · Role 2 four populated live KPIs
+- PASS · Role 2 KPI restores focus
+- PASS · Role 2 ROI directly opens
+- PASS · Role 2 zero cost return undefined
+- PASS · Role 2 savings unverified
+- PASS · Role 2 ROI restores focus
+- PASS · Role 3 SMARTER directly opens
+- PASS · Role 3 seven SMARTER checkpoints
+- PASS · Role 3 SMARTER restores focus
+- PASS · Role 3 SWOT directly opens
+- PASS · Role 3 four SWOT quadrants
+- PASS · Role 3 SWOT restores focus
+- PASS · Role 3 KPI directly opens
+- PASS · Role 3 four populated live KPIs
+- PASS · Role 3 KPI restores focus
+- PASS · Role 3 ROI directly opens
+- PASS · Role 3 zero cost return undefined
+- PASS · Role 3 savings unverified
+- PASS · Cash return: $6,000 benefit / $2,000 cost = 200% net return
+- PASS · Role 3 ROI restores focus
+- PASS · Role 4 SMARTER directly opens
+- PASS · Role 4 seven SMARTER checkpoints
+- PASS · Role 4 SMARTER restores focus
+- PASS · Role 4 SWOT directly opens
+- PASS · Role 4 four SWOT quadrants
+- PASS · Role 4 SWOT restores focus
+- PASS · Role 4 KPI directly opens
+- PASS · Role 4 four populated live KPIs
+- PASS · Role 4 KPI restores focus
+- PASS · Role 4 ROI directly opens
+- PASS · Role 4 zero cost return undefined
+- PASS · Role 4 savings unverified
+- PASS · Role 4 ROI restores focus
+- PASS · Role 5 SMARTER directly opens
+- PASS · Role 5 seven SMARTER checkpoints
+- PASS · Role 5 SMARTER restores focus
+- PASS · Role 5 SWOT directly opens
+- PASS · Role 5 four SWOT quadrants
+- PASS · Role 5 SWOT restores focus
+- PASS · Role 5 KPI directly opens
+- PASS · Role 5 four populated live KPIs
+- PASS · Role 5 KPI restores focus
+- PASS · Role 5 ROI directly opens
+- PASS · Role 5 zero cost return undefined
+- PASS · Role 5 savings unverified
+- PASS · Role 5 ROI restores focus
+- PASS · Role 6 SMARTER directly opens
+- PASS · Role 6 seven SMARTER checkpoints
+- PASS · Role 6 SMARTER restores focus
+- PASS · Role 6 SWOT directly opens
+- PASS · Role 6 four SWOT quadrants
+- PASS · Role 6 SWOT restores focus
+- PASS · Role 6 KPI directly opens
+- PASS · Role 6 four populated live KPIs
+- PASS · Role 6 KPI restores focus
+- PASS · Role 6 ROI directly opens
+- PASS · Role 6 zero cost return undefined
+- PASS · Role 6 savings unverified
+- PASS · Role 6 ROI restores focus
+- PASS · Role overview preserved
+- PASS · Keyboard tabs
+- PASS · Working exhibit navigation
+- PASS · 360px role area no horizontal overflow
+- PASS · 360px ROI dialog no horizontal overflow
+- PASS · 390px role area no horizontal overflow
+- PASS · 390px ROI dialog no horizontal overflow
+- PASS · 768px role area no horizontal overflow
+- PASS · 768px ROI dialog no horizontal overflow
+- PASS · 1024px role area no horizontal overflow
+- PASS · 1024px ROI dialog no horizontal overflow
+- PASS · 1440px role area no horizontal overflow
+- PASS · 1440px ROI dialog no horizontal overflow
+- PASS · Treasury outputs unchanged after interactions
+- PASS · No duplicate IDs
+- PASS · No JS errors: []
+
+Scope: targeted framework interactions and treasury output equality, not full historical regression or live GitHub.
+
+## Career-content separation
+
+- PASS · Career evidence grid replaced by a single profile reference; relative destination exists.
+- PASS · Six role overview dialogs use authority/validation boundaries and a profile link, not career-history repetition.
+- PASS · Old duplicate heading absent from HTML.

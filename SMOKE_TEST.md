@@ -1,3 +1,9 @@
+# Latest edition: 30 targeted committee checks passed
+
+See COMMITTEE_QA.md. Original treasury scenario results were identical to prior edition. Historical QA below.
+
+---
+
 # Prior-version smoke-test history
 
 For the new treasury extension and fresh test results, see [TREASURY_QA.md](TREASURY_QA.md). Earlier results below were carried forward as historical evidence, not rerun in their entirety.
@@ -180,3 +186,11 @@ See `VISUAL_QA.md` for 103/103 current targeted checks. This supersedes earlier 
 
 ## Dashboard-first edition
 See `DASHBOARD_QA.md`: 94 targeted checks, 55 panel/viewport combinations, initial treasury results unchanged. Existing detailed workspaces remain available.
+
+## Role framework edition
+102 targeted Chromium checks passed, including all 24 shortcuts, four framework views per role, keyboard tabs, five responsive widths, ROI arithmetic/reset, working exhibit navigation and unchanged treasury case outputs. See FRAMEWORK_QA.md. Live GitHub and complete historical regression are not verified.
+
+
+## Operating coverage revision
+
+88 targeted browser checks passed. Existing treasury scenarios unchanged; six opening signals and existing navigation retained. See OPERATING_QA.md for actual checks and scope.

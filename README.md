@@ -1,3 +1,13 @@
+# Committee edition · MIT CIS DAF · Job 26157
+
+**Start with the two-page executive brief.** The DAF Executive Dashboard is a candidate work sample prepared for the Faculty Director, not an MIT system. Six primary signals, sample readiness counts, first-ten-days questions, report and daily-to-annual playbook form the executive view. Five supporting indicators remain in Detailed workspaces → Overview. All underlying financial models are retained. All modeled figures and checklists are synthetic; no approval or actual compliance finding is implied.
+
+Publish this website folder only. The separate application-documents folder contains personal resume and cover letter and should not be published. The documents link to the proposed GitHub Pages URL `https://narissa-pgm.github.io/MIT_CIS/` and `executive-brief.pdf` beneath it. Confirm the actual live publication address and links before submission. No site was published or application submitted.
+
+See COMMITTEE_QA.md for 30 new browser checks. Prior QA reports below/included are historical, not a new complete regression test.
+
+---
+
 # MIT CIS · Faculty Director Executive Dashboard
 
 Start with `executive-brief.pdf` (two pages), then open `index.html` for the one-page executive working dashboard. This candidate work sample is not an official MIT system.
@@ -107,3 +117,16 @@ Start with [two-page executive brief (PDF)](executive-brief.pdf) or [print-frien
 - Twelve compact chart workspaces use adjacent interpretation and expandable explanations, with the existing point/row drill-downs and enlargement controls preserved. Narrow screens can scroll dense charts within their own containers.
 - The first-30-days discussion agenda starts at **Proposed · not approved**, with all nine boxes unchecked. Simulation never records real approval.
 - `VISUAL_QA.md` documents the new presentation checks; earlier QA reports are historical. The default treasury scenario outputs are unchanged.
+
+## Role-area decision frameworks
+
+Open Detailed workspaces → Role areas → Six areas · live decision signals. Each of six visual cards has SMARTER, SWOT, KPI and ROI shortcuts plus a role overview. SMARTER uses seven proposed checkpoints; SWOT separates job-description mandates from discovery hypotheses; KPI mirrors existing scenario outputs; ROI models 12-month capacity value or avoidable cash cost with explicit realization and implementation costs. The service strategy ROI uses live potential recovered hours; other benefit inputs default to zero. No achieved savings, actual MIT KPI baseline or approval is implied. Inputs are session-only; do not aggregate overlapping benefits. See FRAMEWORK_QA.md.
+
+## Content separation
+
+`index.html` is the proposed DAF operating model; `career-profile.html` contains professional history and achievements. The evidence tab retains one career-profile link and the institutional source register; role dialogs focus on authority, validation and implementation instead of repeating CV claims.
+
+
+## Operating responsibility completion
+
+Seven expandable workspaces added without new navigation tabs: communications, representation, organizational development and recruitment in Role areas (People & operations); space planning and public-program funding in Portfolio (Financial stewardship); public-program operating model in 90 Days (Change & first 90 days). Use Full Index to jump directly to them. Academic and international counts explicitly describe sample checks; project counts describe modeled provisional packages. All evidence defaults are unapproved. Public-program budget and move-cost screens are separate synthetic planning cases, not posted ledger transactions; the program workflow reads modeled funding, event and communications readiness. See OPERATING_QA.md for the latest targeted browser checks.
