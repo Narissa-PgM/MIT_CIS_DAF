@@ -1,8 +1,12 @@
-# MIT CIS — Administration, Finance & Treasury Interface Work Sample
+# MIT CIS — Director of Administration & Finance Work Sample
 
 **Treasury and liquidity extension · November 26, 2026.** Candidate work sample, not an official MIT system, bank position or authorization. The supplied CIS DAF job description (pp. 2–4; p. 1 outstanding) is the basis for local financial administration; Institute treasury functions are an additional, separately labeled central-VPF interface demonstration.
 
 ## Start here
+
+**Start with the [two-page executive brief (PDF)](executive-brief.pdf). The hub is the appendix.** [Interactive hub](index.html) · [Career profile](career-profile.html).
+
+- [First 10 Days listening agenda](index.html#ninety/first10-listening) · [First 30 Days decision simulation](index.html#ninety/first30-decisions) · [Proposed role-titled org chart](index.html#areas/people-hr).
 
 - [Working platform](index.html#portfolio/treasury13) — 13-week direct cash forecast (primary treasury exhibit).
 - [Cash assumptions and account mapping](index.html#portfolio/treasury-assumptions) — independent opening cash and dated receipts; posted costs not paid again; ledger commitments and remaining estimates drive forecast expenditures.
@@ -72,3 +76,11 @@ Place `index.html`, `career-profile.html`, `README.md`, and `SMOKE_TEST.md` in t
 ## DAF role completeness edition
 
 Start with [two-page executive brief (PDF)](executive-brief.pdf) or [print-friendly HTML](executive-brief.html). The full hub is the interactive appendix. New indexed workspaces: People & HR, academic administration, international engagement screening, space/facilities/IT, MIT systems and first-30-day decision asks. Staffing baseline reads the synthetic capacity model; hiring assumptions are separate from authorization or payroll. No sensitive individual data or actual MIT approvals are stored. See DAF_OPS_QA.md for current tests.
+
+## Application materials
+
+- Resume and cover letter are in the separate application-documents folder of the publication package. Do not publish these personal application documents unless you intend to.
+- Proposed GitHub Pages destination: `https://narissa-pgm.github.io/MIT_CIS/` and `https://narissa-pgm.github.io/MIT_CIS/executive-brief.pdf`. **Not verified live. Confirm the repository name and both links before submitting the resume or letter.**
+- Decisions default to Not started; only explicit user interaction creates simulation status. No institutional approval implied.
+
+- [Final application revision QA](APPLICATION_QA.md): 68/68 targeted local checks passed.

@@ -1,0 +1,74 @@
+# Final application revision — targeted browser checks
+
+Local Chromium checks; not a live GitHub or actual institutional approval test.
+
+- PASS · Unique element IDs
+- PASS · No decision checkbox is preselected
+- PASS · Executive brief PDF exists
+- PASS · Initial browser scripts load
+- PASS · Primary masthead brief link
+- PASS · Initial state explicitly proposed and not started
+- PASS · All nine discussions marked not started
+- PASS · Explicit simulation changes state
+- PASS · Complete simulation never implies actual approval
+- PASS · Reset restores proposed baseline
+- PASS · Listening agenda visible, six group/output cards
+- PASS · Four requested illustrative role titles
+- PASS · Role 1 detail dialog opens
+- PASS · Role 2 detail dialog opens
+- PASS · Role 3 detail dialog opens
+- PASS · Role 4 detail dialog opens
+- PASS · 360px overview responsive
+- PASS · 360px cis responsive
+- PASS · 360px model responsive
+- PASS · 360px areas responsive
+- PASS · 360px control responsive
+- PASS · 360px portfolio responsive
+- PASS · 360px projects responsive
+- PASS · 360px analytics responsive
+- PASS · 360px ninety responsive
+- PASS · 360px evidence responsive
+- PASS · 390px overview responsive
+- PASS · 390px cis responsive
+- PASS · 390px model responsive
+- PASS · 390px areas responsive
+- PASS · 390px control responsive
+- PASS · 390px portfolio responsive
+- PASS · 390px projects responsive
+- PASS · 390px analytics responsive
+- PASS · 390px ninety responsive
+- PASS · 390px evidence responsive
+- PASS · 768px overview responsive
+- PASS · 768px cis responsive
+- PASS · 768px model responsive
+- PASS · 768px areas responsive
+- PASS · 768px control responsive
+- PASS · 768px portfolio responsive
+- PASS · 768px projects responsive
+- PASS · 768px analytics responsive
+- PASS · 768px ninety responsive
+- PASS · 768px evidence responsive
+- PASS · 1024px overview responsive
+- PASS · 1024px cis responsive
+- PASS · 1024px model responsive
+- PASS · 1024px areas responsive
+- PASS · 1024px control responsive
+- PASS · 1024px portfolio responsive
+- PASS · 1024px projects responsive
+- PASS · 1024px analytics responsive
+- PASS · 1024px ninety responsive
+- PASS · 1024px evidence responsive
+- PASS · 1440px overview responsive
+- PASS · 1440px cis responsive
+- PASS · 1440px model responsive
+- PASS · 1440px areas responsive
+- PASS · 1440px control responsive
+- PASS · 1440px portfolio responsive
+- PASS · 1440px projects responsive
+- PASS · 1440px analytics responsive
+- PASS · 1440px ninety responsive
+- PASS · 1440px evidence responsive
+- PASS · Existing treasury weekly and monthly identities retained
+- PASS · No JS errors: []
+
+68/68 passed.
