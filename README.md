@@ -130,3 +130,8 @@ Open Detailed workspaces → Role areas → Six areas · live decision signals. 
 ## Operating responsibility completion
 
 Seven expandable workspaces added without new navigation tabs: communications, representation, organizational development and recruitment in Role areas (People & operations); space planning and public-program funding in Portfolio (Financial stewardship); public-program operating model in 90 Days (Change & first 90 days). Use Full Index to jump directly to them. Academic and international counts explicitly describe sample checks; project counts describe modeled provisional packages. All evidence defaults are unapproved. Public-program budget and move-cost screens are separate synthetic planning cases, not posted ledger transactions; the program workflow reads modeled funding, event and communications readiness. See OPERATING_QA.md for the latest targeted browser checks.
+
+
+## Final review edition
+
+The Faculty Director report opens the fixed two-page PDF (not a dynamic report); the current live recommendation is labeled Recommended action and sentence case in the dashboard and detailed treasury memo. The representation workspace specifies quarterly review with the Faculty Director. No navigation tabs or financial calculations added/changed. Prior dashboard text-export tests are historical and superseded. See FINAL_REVIEW_QA.md.

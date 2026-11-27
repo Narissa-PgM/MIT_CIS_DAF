@@ -194,3 +194,8 @@ See `DASHBOARD_QA.md`: 94 targeted checks, 55 panel/viewport combinations, initi
 ## Operating coverage revision
 
 88 targeted browser checks passed. Existing treasury scenarios unchanged; six opening signals and existing navigation retained. See OPERATING_QA.md for actual checks and scope.
+
+
+## Final review edition
+
+The Faculty Director report opens the fixed two-page PDF (not a dynamic report); the current live recommendation is labeled Recommended action and sentence case in the dashboard and detailed treasury memo. The representation workspace specifies quarterly review with the Faculty Director. No navigation tabs or financial calculations added/changed. Prior dashboard text-export tests are historical and superseded. See FINAL_REVIEW_QA.md.
